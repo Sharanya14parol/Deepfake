@@ -1,0 +1,79 @@
+{
+    "7a38157fcda828e2db8c84d849c6755a397abc9c90fc2a75f6ea51fe8b0cd1f2": {
+        "transactionHash": "4f1dfbda4f0cfa4bafa232acf8cf1f57e6ac58b6f73a370cddccfbf18d4cc9bf",
+        "prediction": "Real",
+        "confidence": 5968,
+        "timestamp": "07-11-2025 06:10:00",
+        "modelVersion": "v1.0"
+    },
+    "f4ded44503126b925f71b63c37f25772ec23945d4e5ec78dea57ef11a5131039": {
+        "transactionHash": "c6c48b073f16cfd31212712f69bd5f3698fd568459b07220e241f738711beac6",
+        "prediction": "Fake",
+        "confidence": 9962,
+        "timestamp": "07-11-2025 10:35:10",
+        "modelVersion": "v1.0"
+    },
+    "1a6c106cbbd6211f33baa476cd74b90e3695174a989e7cbfc508490a8745530e": {
+        "transactionHash": "efbe64dbd89e26d59f71119948c05d913f219bb9fab80d04a1959a81feb129a1",
+        "prediction": "Real",
+        "confidence": 5444,
+        "timestamp": "12-11-2025 22:25:27",
+        "modelVersion": "v1.0"
+    },
+    "26f98cb2822259285eee04bb372b3c770925464c9ba7dac956b30b22398fe8a1": {
+        "transactionHash": "9a95d7d7cc239a5a269931a280ceb488b39cb969fdd87574fdb8513b8a4bb9e9",
+        "prediction": "Real",
+        "confidence": 185,
+        "timestamp": "12-11-2025 23:19:21",
+        "modelVersion": "v1.0"
+    },
+    "0e8799e95dd60ca013c3d18f10671b6d4cb5c8c46dc0f33f16b884f2a43d50a7": {
+        "transactionHash": "630dba719a2a2f9b98f731d8595fb50af499926ab8c05334fac9a507e1ad9fb5",
+        "prediction": "Fake",
+        "confidence": 8262,
+        "timestamp": "13-11-2025 10:29:19",
+        "modelVersion": "v1.0"
+    },
+    "97226319d4492be124add3de042142099d47fde56ae094bd4a01228ec43828ec": {
+        "transactionHash": "b614b15abb5138d80e82bc0e262d1ba6f8c930aab902c193f8ec1e0ea65e1400",
+        "prediction": "Fake",
+        "confidence": 7023,
+        "timestamp": "13-11-2025 10:29:56",
+        "modelVersion": "v1.0"
+    },
+    "50677e1a6500ccf71b7303be03d342d9350fb4beb332aca6fd92c2cea62e4949": {
+        "transactionHash": "f74368d9eddeb6a4415989a2eb9caec747163cae503f9fff4fb83339867e47f7",
+        "prediction": "Fake",
+        "confidence": 9927,
+        "timestamp": "13-11-2025 10:30:16",
+        "modelVersion": "v1.0"
+    },
+    "6bd45bc3e1b8a5682855410dd839f1b040906a7ec783b3263c17d96ea9411205": {
+        "transactionHash": "7407e4e69fcb7728c7db2eb5e0159819a99baf0f4dc7fd477e6e43ce0ce18b50",
+        "prediction": "Real",
+        "confidence": 10000,
+        "timestamp": "13-11-2025 17:51:32",
+        "modelVersion": "v1.0"
+    },
+    "2f7a5dbec2637e915af78ccc95c21e9cc7f9f2c6293d056fd9a7a1f35ade47a9": {
+        "transactionHash": "b28027faa5bcbaaa7e6fb126b1e3b7877920792dfe9ff1e21d50256aacb39ed7",
+        "prediction": "Forged",
+        "confidence": 9956,
+        "timestamp": "13-11-2025 18:01:41",
+        "modelVersion": "v1.0"
+    },
+    "6f95afa0c83ceebc76477c0eb670b2f61dcdfed953f6400ce4422e29224b39de": {
+        "transactionHash": "8eb8bfac6feaa766ab30f85288239b7b0d2f9bb884a16db7d59819635a7b7d3e",
+        "prediction": "Fake",
+        "confidence": 10000,
+        "timestamp": "13-11-2025 18:02:21",
+        "modelVersion": "v1.0"
+    },
+    "8eaeab61926fcdd9011029fa8d455f19a06f1894bb97a8b45de7d01e6f82ab6a": {
+        "transactionHash": "e3dab73efcae1ee6984f7dbaa2367657a1145bc3757f9f232a5ee63e2fde8440",
+        "prediction": "Fake",
+        "confidence": 10000,
+        "timestamp": "13-11-2025 18:54:14",
+        "modelVersion": "v1.0"
+    }
+}
